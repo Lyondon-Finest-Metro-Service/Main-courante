@@ -13,6 +13,7 @@ description:
   en:
     - Every post writes to the same log. One line per event, with the time, the place and the name of the staff member.
     - Once written, a line is never erased. It is corrected by another line.
+icon: icon.png
 poster: poster.png
 posterAlt:
   fr: Une main courante noire descend un escalier noir, sur fond jaune.
